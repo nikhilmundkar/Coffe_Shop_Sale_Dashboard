@@ -18,5 +18,4 @@ Power BI, DAX
 - Madhapur is the top store
 - Night is the weakest period
 
-## How to open
-Download the .pbix file and open it in Power BI Desktop.
+
